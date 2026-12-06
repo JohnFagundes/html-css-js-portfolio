@@ -479,7 +479,12 @@ section {
 
 .about-containers {
   display: flex;
+  flex-wrap: wrap;
   gap: 1rem;
+}
+
+#experience .about-containers > .details-container {
+  flex: 1 1 280px;
 }
 
 .experience-sub-title {
@@ -487,6 +492,45 @@ section {
   font-weight: 600;
   font-size: 1.35rem;
   margin-bottom: 1.3rem;
+}
+
+.section-label {
+  margin-top: 0.4rem;
+  margin-bottom: 0.9rem;
+  text-align: center;
+}
+
+.career-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  margin-bottom: 1.6rem;
+}
+
+.career-card {
+  text-align: left;
+}
+
+.career-card h3 {
+  color: var(--text);
+  font-size: 1.05rem;
+  margin-bottom: 0.2rem;
+}
+
+.career-meta {
+  color: var(--text-soft);
+  font-size: 0.9rem;
+  margin-bottom: 0.7rem;
+}
+
+.career-card ul {
+  padding-left: 1.15rem;
+  color: var(--text-soft);
+}
+
+.career-card li + li {
+  margin-top: 0.4rem;
 }
 
 #experience .article-container {
@@ -584,6 +628,7 @@ section {
 
 .contact-info-upper-container {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   border-radius: 1rem;
   border: 1px solid var(--border);
